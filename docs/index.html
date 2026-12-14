@@ -11,6 +11,9 @@ h1,h2{color:#214f3f} a{color:#1b5e4a} table{width:100%;border-collapse:collapse;
 th,td{border:1px solid #d9d5c5;padding:8px 10px;text-align:left} th{background:#edf2ee}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:1.25rem 0}
 .card{background:#fff;border:1px solid #d9d5c5;border-radius:8px;padding:12px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:1rem}
+.table-wrap table{margin-top:0;min-width:560px}
+.dl a{display:inline-block;padding:10px 0;min-height:44px;box-sizing:border-box}
 </style>
 </head>
 <body>
@@ -28,7 +31,11 @@ th,td{border:1px solid #d9d5c5;padding:8px 10px;text-align:left} th{background:#
   <li><strong>Coconut Oil (Cocos Nucifera Oil)</strong> has no separate oil row; the 4/5 entry on p. 325 specifically tested <em>Coconut Butter</em> (<a href="https://comedogeniccheck.com/is-coconut-oil-comedogenic">citation notes</a>).</li>
   <li><strong>Jojoba Oil (Simmondsia Chinensis Seed Oil)</strong> preserves its published <code>0–2</code> range footnote, separate from <em>Sulfated Jojoba Oil</em> at 3/5 (<a href="https://comedogeniccheck.com/is-jojoba-oil-comedogenic">citation notes</a>).</li>
 </ul>
+<h2>Download the Data</h2>
+<p class="dl"><a href="https://github.com/liuyan-wjy/fulton-1989-comedogenic-dataset/blob/main/data/fulton-1989-ratings.csv">CSV (fulton-1989-ratings.csv)</a> · <a href="https://github.com/liuyan-wjy/fulton-1989-comedogenic-dataset/blob/main/data/fulton-1989-ratings.json">JSON (fulton-1989-ratings.json)</a></p>
+<p><strong>Limits:</strong> historical rabbit-ear comedogenicity assays describe raw materials under laboratory test conditions (typically 10% in propylene glycol) and cannot predict individual human skin reactions to finished cosmetic formulations (see Draelos &amp; DiNardo, 2006).</p>
 <h2>All 215 Transcribed Entries</h2>
+<div class="table-wrap">
 <table>
 <thead><tr><th>Ingredient</th><th>Rating (0–5)</th><th>Common INCI Aliases</th><th>Table I Citation</th></tr></thead>
 <tbody>
@@ -249,5 +256,6 @@ th,td{border:1px solid #d9d5c5;padding:8px 10px;text-align:left} th{background:#
 <tr><td>Zinc Stearate</td><td><strong>0</strong></td><td></td><td>Table I, p. 326</td></tr>
 </tbody>
 </table>
+</div>
 </body>
 </html>
